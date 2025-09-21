@@ -1,0 +1,92 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-image:linear-gradient(rgba(0,0,0,0.4)),url("img/pexels-pixabay-220067.jpg") ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+h2{
+  
+ white-space: nowrap;
+  overflow-x: auto;
+
+}
+
+section{
+  
+  /* background-color: #222831; */
+  width: 30%;
+  justify-content: center;
+  display: flex;
+  padding: 10px;
+}
+div{
+  display: flex;
+  justify-content: center;
+  background-color: #393E46;
+  box-shadow: 0 0 7px #393E46;
+  width: 90%;
+  padding: 10px;
+  flex-wrap: wrap;
+  border-radius: 15px;
+}
+section div span{
+  width: 90%;
+  padding: 5px;
+  height: 100px;
+  margin: 10px;
+  border-radius: 15px;
+  background-color: #EEEEEE;
+  direction: rtl;
+  border: 1px solid;
+  box-shadow: 0 0 10px #EEEEEE ;
+}
+button{
+  width: 21%;
+  height: 70px;
+  margin: 5px;
+  font-size: 25px;
+  border-radius: 15px;
+  background-color: gold;
+  border: none;
+  /* border: 2px solid orange; */
+   box-shadow: 0 0 7px gold;
+   transition: 1s;
+}
+
+button:hover{
+  transform: scale(1.1);
+  transition: 1s;
+}
+
+.btn-2{
+  width: 45%;
+  background-color: chartreuse;
+  box-shadow: 0 0 7px chartreuse;
+}
+
+.red{
+  background-color: red;
+  box-shadow: 0 0 7px red;
+}
+.aqua{
+  background-color: aqua;
+  box-shadow: 0 0 7px aqua;
+}
+
+/* h2{
+  margin: 0;
+} */
+p{
+  color: gray;
+}
+@media only screen and (max-width: 600px) {
+section{
+  width: 80%;
+}
+}
